@@ -29,7 +29,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.0
-Release:          2%{?dist}
+Release:          3%{?dist}
 Summary:          Intel(R) C600 Series Chipset SAS Controller (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -181,5 +181,8 @@ fi
 
 
 %changelog
+* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-3
+- Rebuild for 4.18.0-305.12.1.el8_4
+
 * Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-2
 - Initial version
