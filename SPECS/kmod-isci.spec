@@ -181,8 +181,14 @@ fi
 
 
 %changelog
-* Thu Jul 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-2
+* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-2
 - Rebuild for 4.18.0-326.el8
+- Fix provides/requires
+- Fix kernel dependencies
+- Add convenient provides kmod-aacraid-`uname -r`
+- Fix installonlypkg detection
+- Recreate source tarballs
+- Rebuild for dist = .el8s
 
 * Wed Jul 21 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-1
 - Initial version
