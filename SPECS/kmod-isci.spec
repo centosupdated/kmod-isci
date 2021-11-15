@@ -1,10 +1,6 @@
 %global pkg isci
 
-%global kernel_version 5.14.0-1.el9
-
-%global _use_internal_dependency_generator 0
-%global __find_requires /usr/lib/rpm/redhat/find-requires
-%global __find_provides /usr/lib/rpm/redhat/find-provides
+%global kernel_version 5.14.0-31.el9
 
 %global debug_package %{nil}
 
@@ -140,17 +136,5 @@ fi
 
 
 %changelog
-* Tue Sep 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-5
-- Convert to kABI tracking kmod package (kernel >= 5.14.0-1.el9)
-
-* Thu Sep 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-4
-- Rebuild for 5.14.0-4.el9
-
-* Sun Sep 19 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-3
-- Rebuild for 5.14.0-3.el9
-
-* Wed Sep 15 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-2
-- Rebuild for 5.14.0-2.el9
-
-* Sat Sep 04 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-1
-- Initial version
+* Thu Dec 16 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-5
+- Convert to kABI tracking kmod package (kernel >= 5.14.0-31.el9)
