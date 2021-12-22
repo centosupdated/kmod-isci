@@ -1,6 +1,6 @@
 %global pkg isci
 
-%global kernel_version 5.14.0-32.el9
+%global kernel_version 5.14.0-34.el9
 
 %global debug_package %{nil}
 
@@ -136,8 +136,9 @@ fi
 
 
 %changelog
-* Thu Dec 16 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-6
-- Rebuild for 5.14.0-32.el9
+* Wed Dec 22 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-6
+- Rebuild for 5.14.0-34.el9
+- Skip unreleased kernel -32 and -33
 
 * Thu Dec 16 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-5
 - Convert to kABI tracking kmod package (kernel >= 5.14.0-31.el9)
