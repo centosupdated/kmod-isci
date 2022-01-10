@@ -1,6 +1,6 @@
 %global pkg isci
 
-%global kernel_version 4.18.0-315.el8
+%global kernel_version 4.18.0-358.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -19,7 +19,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.0
-Release:          5%{?dist}
+Release:          6%{?dist}
 Summary:          Intel(R) C600 Series Chipset SAS Controller (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -140,5 +140,8 @@ fi
 
 
 %changelog
+* Mon Jan 10 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.0-6
+- Rebuild for 4.18.0-358.el8
+
 * Tue Sep 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.0-5
 - Convert to kABI tracking kmod package (kernel >= 4.18.0-315.el8)
