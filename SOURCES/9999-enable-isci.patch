@@ -1,0 +1,5 @@
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -2 +2 @@
+-obj-$(CONFIG_SCSI_ISCI) += isci.o
++obj-m += isci.o
