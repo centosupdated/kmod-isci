@@ -1,6 +1,8 @@
 %global pkg isci
 
-%global kernel_version 5.14.0-41.el9
+%global driver_version 5.14.0-1.el9
+
+%global kernel_version 5.14.0-31.el9
 
 %global debug_package %{nil}
 
@@ -14,14 +16,15 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.14
-Release:          10%{?dist}
+Version:          5.14.0.1
+Release:          1%{?dist}
 Summary:          Intel(R) C600 Series Chipset SAS Controller (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
 URL:              https://www.kernel.org/
 
-Source0:          %{pkg}-%{version}.tar.xz
+Source0:          %{pkg}-%{driver_version}.tar.xz
+Patch9999:        9999-enable-isci.patch
 
 ExclusiveArch:    x86_64
 
@@ -71,7 +74,7 @@ found in the Intel(R) C600 series chipset. Supported devices:
 
 
 %prep
-%autosetup -p1 -n %{pkg}-%{version}
+%autosetup -p1 -n %{pkg}-%{driver_version}
 
 
 %build
@@ -136,22 +139,6 @@ fi
 
 
 %changelog
-* Fri Jan 14 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14-10
-- Rebuild for 5.14.0-41.el9
-
-* Sat Dec 25 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-9
-- Rebuild for 5.14.0-39.el9
-- Skip unreleased kernel -38
-
-* Thu Dec 23 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-8
-- Rebuild for 5.14.0-37.el9
-
-* Wed Dec 22 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-7
-- Rebuild for 5.14.0-36.el9
-
-* Wed Dec 22 2021 Kmods SIG <sig-kmods@centosproject.org> - 5.14-6
-- Rebuild for 5.14.0-34.el9
-- Skip unreleased kernel -32 and -33
-
-* Thu Dec 16 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14-5
-- Convert to kABI tracking kmod package (kernel >= 5.14.0-31.el9)
+* Thu Jan 13 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-1
+- Switch to EL kernel source and versioning
+- kABI tracking kmod package (kernel >= 5.14.0-31.el9)
