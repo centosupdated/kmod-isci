@@ -55,6 +55,11 @@ Requires(post):   %{_sbindir}/weak-modules
 Requires(postun): %{_sbindir}/weak-modules
 
 
+%if "%{version}" == "5.14.0.1" && "%{release}" == "11%{?dist}"
+Obsoletes:        kmod-%{pkg} = %{?epoch:%{epoch}:}%{version}-10%{?dist}
+%endif
+
+
 %description
 This driver supports the 6Gb/s SAS capabilities of the storage control unit
 found in the Intel(R) C600 series chipset. Supported devices:
