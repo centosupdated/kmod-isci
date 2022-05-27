@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-1.el9
 
-%global kernel_version 5.14.0-83.el9
+%global kernel_version 5.14.0-85.el9
 
 %global debug_package %{nil}
 
@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.1
-Release:          26%{?dist}
+Release:          27%{?dist}
 Summary:          Intel(R) C600 Series Chipset SAS Controller (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -141,6 +141,9 @@ fi
 
 
 %changelog
+* Fri May 27 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-27
+- Rebuild for 5.14.0-85.el9
+
 * Thu May 26 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-26
 - Rebuild for 5.14.0-83.el9
 
