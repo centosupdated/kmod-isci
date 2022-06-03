@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-257.el8
 
-%global kernel_version 4.18.0-358.el8
+%global kernel_version 4.18.0-394.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.257
-Release:          4%{?dist}
+Release:          5%{?dist}
 Summary:          Intel(R) C600 Series Chipset SAS Controller (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -150,6 +150,9 @@ fi
 
 
 %changelog
+* Fri Jun 03 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.257-5
+- Rebuild for 4.18.0-394.el8
+
 * Thu Jan 27 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.257-4
 - Add obsoletes for update path
 
